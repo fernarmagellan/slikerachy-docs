@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<node name="/org/myos/Storage">
+  <interface name="org.myos.Storage1">
+    <method name="ListBlockDevices">
+      <arg name="devices" type="a(stbb)" direction="out"/>
+    </method>
+  </interface>
+</node>

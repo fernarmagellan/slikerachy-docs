@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE node PUBLIC "-//freedesktop//DTD D-BUS Object Introspection 1.0//EN"
+  "http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">
+<node name="/org/myos/System">
+  <interface name="org.myos.System1">
+    <method name="GetStatus">
+      <arg name="os_id" type="s" direction="out"/>
+      <arg name="os_version" type="s" direction="out"/>
+      <arg name="api_major" type="u" direction="out"/>
+      <arg name="daemon_version" type="s" direction="out"/>
+    </method>
+    <method name="GetInfo">
+      <arg name="kernel_release" type="s" direction="out"/>
+      <arg name="architecture" type="s" direction="out"/>
+      <arg name="uptime_seconds" type="t" direction="out"/>
+    </method>
+    <method name="ListCapabilities">
+      <arg name="capabilities" type="as" direction="out"/>
+    </method>
+  </interface>
+</node>

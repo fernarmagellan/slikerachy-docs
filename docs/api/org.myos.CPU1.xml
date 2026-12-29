@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<node name="/org/myos/CPU">
+  <interface name="org.myos.CPU1">
+    <method name="GetTopology">
+      <arg name="online" type="au" direction="out"/>
+      <arg name="present" type="au" direction="out"/>
+      <arg name="entries" type="a(uuu)" direction="out"/>
+    </method>
+  </interface>
+</node>
